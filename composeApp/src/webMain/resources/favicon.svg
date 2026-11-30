@@ -1,22 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="106 94 300 300" role="img" aria-label="How old am I">
-  <rect x="116" y="136" width="280" height="256" rx="36" fill="#1565C0"/>
-  <rect x="136" y="200" width="240" height="172" rx="20" fill="#E3F2FD"/>
-  <g fill="#1565C0" stroke="#FFFFFF" stroke-width="10">
-    <rect x="171" y="100" width="30" height="68" rx="15"/>
-    <rect x="241" y="100" width="30" height="68" rx="15"/>
-    <rect x="311" y="100" width="30" height="68" rx="15"/>
-  </g>
-  <g fill="#FF8F00">
-    <path d="M216 218c9 12 13 20 13 27a13 13 0 0 1-26 0c0-7 4-15 13-27z"/>
-    <path d="M256 218c9 12 13 20 13 27a13 13 0 0 1-26 0c0-7 4-15 13-27z"/>
-    <path d="M296 218c9 12 13 20 13 27a13 13 0 0 1-26 0c0-7 4-15 13-27z"/>
-  </g>
-  <g fill="#1565C0">
-    <rect x="209" y="254" width="14" height="34" rx="4"/>
-    <rect x="249" y="254" width="14" height="34" rx="4"/>
-    <rect x="289" y="254" width="14" height="34" rx="4"/>
-    <rect x="172" y="284" width="168" height="64" rx="12"/>
-  </g>
-  <path fill="#FFFFFF" d="M172 296a12 12 0 0 1 12-12h144a12 12 0 0 1 12 12v12a14 14 0 0 1-28 0a14 14 0 0 1-28 0a14 14 0 0 1-28 0a14 14 0 0 1-28 0a14 14 0 0 1-28 0a14 14 0 0 1-28 0z"/>
-  <rect x="156" y="346" width="200" height="12" rx="6" fill="#0D47A1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 78 320 320" role="img" aria-label="How old am I">
+  <rect x="96" y="78" width="320" height="320" rx="64" fill="#E3F2FD"/>
+  <path d="M222 176a34 34 0 1 1 50 30c-10 6-16 12-16 24v6" fill="none" stroke="#1565C0" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="262" r="14" fill="#1565C0"/>
+  <path d="M256 92c13 17 18 28 18 37a18 18 0 0 1-36 0c0-9 5-20 18-37z" fill="#FF8F00"/>
+  <rect x="136" y="276" width="240" height="100" rx="16" fill="#1565C0"/>
+  <path fill="#FFFFFF" d="M136 292a16 16 0 0 1 16-16h208a16 16 0 0 1 16 16v12a20 20 0 0 1-40 0a20 20 0 0 1-40 0a20 20 0 0 1-40 0a20 20 0 0 1-40 0a20 20 0 0 1-40 0a20 20 0 0 1-40 0z"/>
+  <rect x="116" y="370" width="280" height="14" rx="7" fill="#0D47A1"/>
 </svg>
