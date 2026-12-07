@@ -3,7 +3,7 @@ package dev.yuyuyuyuyu.howoldami
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import dev.yuyuyuyuyu.howoldami.ui.main.MainScreen
-import dev.yuyuyuyuyu.mycomposables.MyMaterialTheme
+import dev.yuyuyuyuyu.mycomposables.LittleDivaTheme
 import kotlinx.datetime.TimeZone
 import kotlin.time.Clock
 import kotlin.time.ExperimentalTime
@@ -15,7 +15,7 @@ fun App(
     clock: Clock = Clock.System,
     timeZone: TimeZone = TimeZone.currentSystemDefault(),
 ) {
-    MyMaterialTheme {
+    LittleDivaTheme {
         MainScreen(clock = clock, timeZone = timeZone)
     }
 }
