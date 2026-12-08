@@ -1,8 +1,8 @@
 {
 	"name": "How old am I",
 	"short_name": "How old",
-	"theme_color": "#FFF8F5",
-	"background_color": "#FFF8F5",
+	"theme_color": "#F2F8FF",
+	"background_color": "#F2F8FF",
 	"display": "standalone",
 	"scope": "./",
 	"start_url": "./",
