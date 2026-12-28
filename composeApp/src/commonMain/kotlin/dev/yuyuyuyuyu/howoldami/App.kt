@@ -5,6 +5,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import dev.yuyuyuyuyu.howoldami.ui.main.MainScreen
 import dev.yuyuyuyuyu.mycomposables.LittleDivaTheme
 import kotlinx.datetime.TimeZone
+import kotlinx.datetime.TimeZoneContext
 import kotlin.time.Clock
 import kotlin.time.ExperimentalTime
 
@@ -13,7 +14,7 @@ import kotlin.time.ExperimentalTime
 @Preview
 fun App(
     clock: Clock = Clock.System,
-    timeZone: TimeZone = TimeZone.currentSystemDefault(),
+    timeZone: TimeZone = TimeZoneContext.System.currentTimeZone(),
 ) {
     LittleDivaTheme {
         MainScreen(clock = clock, timeZone = timeZone)

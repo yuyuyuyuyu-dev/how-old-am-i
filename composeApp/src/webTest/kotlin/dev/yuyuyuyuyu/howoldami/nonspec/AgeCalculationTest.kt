@@ -6,7 +6,7 @@ import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.v2.runComposeUiTest
 import dev.yuyuyuyuyu.howoldami.App
 import kotlinx.datetime.LocalDate
-import kotlinx.datetime.TimeZone
+import kotlinx.datetime.TimeZoneContext
 import kotlinx.datetime.toLocalDateTime
 import kotlin.test.Test
 import kotlin.time.Clock
@@ -21,7 +21,7 @@ class AgeCalculationTest {
             val thisYear =
                 Clock.System
                     .now()
-                    .toLocalDateTime(TimeZone.currentSystemDefault())
+                    .toLocalDateTime(TimeZoneContext.System.currentTimeZone())
                     .year
             setContent { App() }
 
