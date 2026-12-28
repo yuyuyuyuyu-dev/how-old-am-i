@@ -23,6 +23,10 @@ ktlint {
 }
 
 kotlin {
+    compilerOptions {
+        allWarningsAsErrors = true
+    }
+
     @OptIn(ExperimentalWasmDsl::class)
     wasmJs {
         browser {
@@ -37,7 +41,7 @@ kotlin {
         }
         binaries.executable()
         compilerOptions {
-            freeCompilerArgs.add("-Xpartial-linkage-loglevel=ERROR")
+            freeCompilerArgs.add("-Xpartial-linkage-loglevel=error")
         }
     }
 
@@ -63,8 +67,7 @@ kotlin {
         }
         webTest.dependencies {
             implementation(libs.kotlin.test)
-            @OptIn(org.jetbrains.compose.ExperimentalComposeLibrary::class)
-            implementation(compose.uiTest)
+            implementation(libs.compose.uiTest)
             implementation(libs.kotlinx.coroutines.test)
         }
     }
